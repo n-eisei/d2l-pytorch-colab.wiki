@@ -13,6 +13,13 @@ docker run --rm -ti --gpus all --shm-size=500m --name d2l -p 8188:8188  -v `pwd`
 ```
 
 PCにはGPUがなければ、Colabの環境でGPUを使うことができます。
+Colab環境で、"!pip install d2l==1.0.0-beta0"の代わりに、下記のように、d2lライブラリをインストールする必要です、
+```
+!pip install setuptools==65.5.0 pip==21
+!pip install d2l==1.0.0-beta0
+```
+また、Colab環境でGPUを有効するために、
+メニューの[ランタイム] --> [ランタイムタイプの変更]を開いて、GPU(T4/)を選んでください。それで、alexnet.ipynbの実行が通れます。
 
 
 
