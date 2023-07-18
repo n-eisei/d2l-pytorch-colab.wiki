@@ -1,4 +1,4 @@
-以下のエラーが発生：
+chapter_convolutional‐modern/alexnet.ipynbには、以下のエラー発生が報告されています。
 ```
 ERROR: Unexpected bus error encountered in worker. This might be caused by insufficient shared memory (shm).
 ```
