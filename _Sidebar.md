@@ -1,2 +1,1 @@
-## [[問題リスト]]
-  * [[alexnet.ipynbエラーについて]]
+* [[alexnet.ipynbエラーについて]]
