@@ -1,2 +1,2 @@
-* [[home]]
+* [[issue]]
   * [[alexnet-error]]
