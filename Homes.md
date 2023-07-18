@@ -1,1 +1,1 @@
-Welcome to the d2l-pytorch-colab wiki!
+本プロジェクトの問題を解決するwiki
